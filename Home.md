@@ -9,4 +9,4 @@ Raspberry PI tasks
 * react to rotary encoder button events (perform actions)
 * communicate with Arduino (act as remote terminal) using serial protocol
 
-[Raspberry PI Setup](/piot-home/wiki/Raspberry-Pi-setup)
+[Raspberry PI Setup](/skmatik/piot-home/wiki/Raspberry-Pi-setup)
