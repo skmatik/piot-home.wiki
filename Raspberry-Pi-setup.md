@@ -45,10 +45,16 @@
 
 * sudo apt-get install git
 
-# Install Paho MQTT Client
+## Install Paho MQTT Client
 
 * sudo apt-get install libssl-dev
 * git clone https://github.com/eclipse/paho.mqtt.c.git
 * cd paho.mqtt.c
 * make
 * sudo make install prefix=/usr
+
+## Disable HDMI
+
+* sudo vi /etc/rc.local
+* add `/usr/bin/tvservice -o` above line `exit 0`
+
